@@ -1,0 +1,33 @@
+.floated {float: right;
+    position: relative;
+    margin: 0 0 10px 10px;
+    background-color: lightpink;
+    width: 60%;
+    height: 30%;
+    border: gold 2px solid;
+}
+.internal{
+    position: absolute;
+    width: 80%;
+    height: 80%;
+    background-color: lightgreen;
+    border: green 2px solid;
+    
+}
+.fixed {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    width: 150px;
+    height: 100px;
+    background-color: lightgray;
+    border: gray 2px solid;
+    text-align: center;
+    padding-top: 10px;
+}
+p{
+    float: right;
+    background-color: magenta;
+    height: 100%;
+    width: 0%;
+}
